@@ -1,6 +1,9 @@
-![zoe](http://i66.tinypic.com/121rakn.png)
 
-![matti](http://i65.tinypic.com/15xpvvc.jpg)
+![Matti](http://i65.tinypic.com/15xpvvc.jpg)
 
-![kt](http://i67.tinypic.com/1znri47.jpg)
+![Lindy](http://i67.tinypic.com/1znri47.jpg)
+
+![KT](http://i68.tinypic.com/t07148.jpg)
+
+![Zoe](http://i63.tinypic.com/29m1zwg.jpg)
 
