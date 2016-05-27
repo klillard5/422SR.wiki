@@ -12,6 +12,9 @@ o	Riders: Efficiently request a ride over the phone or computer
 o	Dispatch: Have request information clearly laid out for ease of scheduling rides
 
 
+# System context
+We are building our program with HTML, CSS and Java Script on our front-end and then Express, Mongoose and Mongodb on our back-end.  For this updated project we plan to add a map feature to it so we will be using Google Maps API.
+
 
 # Use Cases
 ### Scenario 1: Rider requests a pick up:
