@@ -1,0 +1,3 @@
+### General Description
+
+The client communicates with the server using Express. Express handles 90% of communication between client and server. Passport is used for encrypted verification of passwords, the client requests access to a profile page and the server goes to Passport, verifying the persons login credentials, then server responds. A rider can submit a ride and it goes through Express to the server and to the database.  Mongoose allows the server to communicate with database.  A dispatcher can also make a submission and request to be updated on all the current rides. The server then retrieves requested information from the database and returns it to the client, and the client displays it.  Dispatch may only be accessed from the HTML client. 
