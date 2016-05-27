@@ -1,4 +1,4 @@
-## Purpose of the proposed system
+# Purpose of the proposed system
 
 The purpose of the Safe Ride project is to create a web-based app and an accompanying android app that makes it easier for the users to make a reservation for a ride with Safe Ride at night.  The intended audience for this app is the students, faculty and staff of the University of Oregon and the employees of Safe Ride.
 
