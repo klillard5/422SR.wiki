@@ -29,7 +29,7 @@ Lindy Myers | Android Application Design & Development, Web Application Front En
 ## Milestones
 
 Part | Milestone | Reached
------------- | -------------
+------------ | ------------- | ------------- 
 Web Application Finished | Go Live! | 4/25/16
 Map Implementation | Maps Displays Web Application | 5/16/2016
 Map Implementation | 'Drop Pin' Feature Functional | 5/20/2016
