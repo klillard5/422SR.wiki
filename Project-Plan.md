@@ -16,3 +16,12 @@ We have identified a risk in providing multiple use case scenarios in the mobile
 We have identified a risk in getting our mobile application to communicate with the same database as our web application. Ride requests do not submit to the database. Due to time constraints, we have decided to build the mobile application as ready to be connected to a database hosted on a different server. This is the most practical solution because the server that currently hosts our database and web app is not a long term option, and will need to be changed before go live. 
 We have also identified a risk in the map API implementation, as FireBase does not accurately store and save our users location data. To mitigate this risk in limited time, we will use the map as a visual tool and still require users to manually enter their address. 
 
+
+## Assignment of Responsibilities
+
+Team Member | Role
+------------ | -------------
+Katie Lilliard | Map Implementation, Web Application Front End
+Matthew Cone | Web Application Back End
+Zoe Olson | Android Application Design & Development
+Lindy Myers | Android Application Design & Development, Web Application Front End
