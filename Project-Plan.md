@@ -26,8 +26,7 @@ Matthew Cone | Web Application Back End
 Zoe Olson | Android Application Design & Development
 Lindy Myers | Android Application Design & Development, Web Application Front End
 
-
- ## Milestones
+## Milestones
 
 Part | Milestone | Reached
 ------------ | -------------
