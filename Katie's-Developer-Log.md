@@ -10,6 +10,6 @@ Went through online tutorials on how Google API mapping works and got the map wo
 Updated the website by styling the text boxes.
 
 ### May 22nd week:
-	Worked on Google API and getting it to connect with FireBase but unfortunately I couldn't do it successfully.  Figuring out how Google API sends information to a database is what will be the next step in the newer version.
+Worked on Google API and getting it to connect with FireBase but unfortunately I couldn't do it successfully.  Figuring out how Google API sends information to a database is what will be the next step in the newer version.
 
 Updated the website and added the boundaries to the front page so riders can make sure they are within the correct area. Cleaned up the front page and then organized our github account so it's easier to understand and not as cluttered.
