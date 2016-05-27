@@ -11,5 +11,22 @@ o	Dispatch: Have request information clearly laid out for ease of scheduling rid
 ## Value
 This app will make it not only easier for students, faculty or staff to request a ride with Safe Ride but will also make it easier for dispatchers to organize rides in the most efficient way possible.  This web-based app will become most useful during the busiest times for Safe Ride every night, 9-10pm Sunday-Thursday and 8-11pm Friday-Saturday.  It will make it so riders will be able to get a confirmation as to whether or not they can schedule a ride that fits into the schedule.  It will also make scheduling smoother for dispatchers in the office during these busy times.  
 
+# Use Cases
+### Scenario 1: Rider requests a pick up:
+**Input fields**
+- Name
+- UO ID number
+- Phone number
+- Party size
+- Desired pick-up time
+- Pick-up location
+- Drop-off location
+- Any additional information (like having a bike)
+
+### Scenario 2: Dispatcher retrieves request information:
+- Go to Saferide & submit login information
+- Click button to retrieve list of requests
+- The above information in list form of all rider requests
+
 
 
