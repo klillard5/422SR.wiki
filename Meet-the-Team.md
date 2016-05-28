@@ -1,4 +1,4 @@
-## Matthew Cone
+## Matthew (Matti) Cone
 ![Matti](http://i65.tinypic.com/15xpvvc.jpg)
 
 ## Lindy Myers
