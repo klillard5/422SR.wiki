@@ -37,14 +37,14 @@ Android Application | First Screen Complete | 5/17/2016
 Android Application | Second Screens Complete with Button Handling | 5/23/2016
 
 
-### Iterations
-## Project1:
+## Iterations
+### Project1:
 Week 1: Educating ourselves
 Week 2: Lindy and Katie work on front end, Matti works on back end
 Week 3: Lindy designs, Matti and Katie connect front and back end
 Week 4: Testing and frills
 
-## Project2:
+### Project2:
 - Mobile GPS tracking
 - Mobile app for user input
 - Separate website for dispatchers
