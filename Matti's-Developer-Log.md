@@ -1,4 +1,3 @@
-DevLog Matti cone
 
 ### 5/9- 
 
